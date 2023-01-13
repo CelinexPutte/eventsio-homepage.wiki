@@ -1,6 +1,6 @@
 # Analyseren
 
-Op maandag 9 januari heb ik een briefing gehad bij mijn opdrachtgever. Van tevoren had ik opgezocht welke informatie ik nodig had. de briefing verliep een beetje rommelig omdat het zelf ook studenten zijn en ze niet zo goed wisten wat ze wilden. Dit resulteert wel in dat ze mij erg vrij laten met deze opdracht. Uiteindelijk heb ik zo veel mogelijk informatie verzameld en duidelijke afspraken gemaakt. De volgende dag heb ik de debriefing opgestuurd en deze was goedgekeurd. De volledige debriefing staat bij het tabje 'Debriefing'.
+Op maandag 9 januari heb ik een briefing gehad bij mijn opdrachtgever. Van tevoren had ik opgezocht welke informatie ik nodig had. de briefing verliep een beetje rommelig omdat het zelf ook studenten zijn en ze niet zo goed wisten wat ze wilden. Dit resulteert wel in dat ze mij erg vrij laten met deze opdracht. Uiteindelijk heb ik zo veel mogelijk informatie verzameld en duidelijke afspraken gemaakt. De volgende dag heb ik de debriefing opgestuurd en deze was goedgekeurd. De volledige debriefing staat bij het tabje ['Debriefing'](https://github.com/CelinexPutte/the-startup-responsive-interactieve-website/wiki/Debriefing).
 
 Er bestaat nog geen website. Er is alleen een logo en de kleuren zijn bekend.
 
