@@ -1,2 +1,39 @@
 # Analyseren
 
+Op maandag 9 januari heb ik een briefing gehad bij mijn opdrachtgever. Van tevoren had ik opgezocht welke informatie ik nodig had. de briefing verliep een beetje rommelig omdat het zelf ook studenten zijn en ze niet zo goed wisten wat ze wilden. Dit resulteert wel in dat ze mij erg vrij laten met deze opdracht. Uiteindelijk heb ik zo veel mogelijk informatie verzameld en duidelijke afspraken gemaakt. De volgende dag heb ik de debriefing opgestuurd en deze was goedgekeurd. De volledige debriefing staat bij het tabje 'Debriefing'.
+
+Er bestaat nog geen website. Er is alleen een logo en de kleuren zijn bekend.
+
+# Ontwerpen
+
+## Low-fi schetsen
+Ik ben begonnen met ideeën te verkennen door middel van low-fi schetsen:
+
+<img src=https://user-images.githubusercontent.com/112859814/212272952-67ca5cb7-5324-4c94-b089-b2bf47b2bcc1.jpg alt="Low-fi schets 1" width=25%>
+<img src=https://user-images.githubusercontent.com/112859814/212272959-3110d1bb-817d-4f86-8ce2-03789b50683d.jpg alt="Low-fi schets 2" width=25%>
+<img src=https://user-images.githubusercontent.com/112859814/212272963-476c7178-5b06-45cc-891b-f36e7df06329.jpg alt="Low-fi schets 3" width=25%>
+<img src=https://user-images.githubusercontent.com/112859814/212272966-ce324f3d-89ca-4023-8abe-2299569bf13f.jpg alt="Low-fi schets 4" width=25%>
+<img src=https://user-images.githubusercontent.com/112859814/212272967-86064418-b258-4adb-9384-03a76720e5f3.jpg alt="Low-fi schets 5" width=25%>
+<img src=https://user-images.githubusercontent.com/112859814/212274358-1fe6bd41-f858-4301-852a-662566144974.jpg alt="Low-fi schets 6" width=25%>
+
+## High-fi schetsen
+
+Vervolgens heb ik op mijn tablet een high-fi schets gemaakt:
+
+<img src=https://user-images.githubusercontent.com/112859814/212274272-41f001e3-5cf2-4b08-8c48-57e33a98cf52.jpg alt="High-fi schets mobiel" width=25%>
+<img src=https://user-images.githubusercontent.com/112859814/212274259-ce4d7a76-ffcc-4e23-800b-7f3eb3ef7a75.jpg alt="High-fi schets desktop" width=50%>
+
+## Breakdownschets
+
+Hiervan heb ik ook een breakdownschets gemaakt:
+
+<img src=https://user-images.githubusercontent.com/112859814/212275724-2690d75a-2629-4308-a1ee-d9c28cd09939.jpg alt="Breakdownschets" width=25%>
+
+## Definitieve schets
+
+Na feedback van de opdrachtgever, is dit de definitieve schets geworden:
+
+<img src=https://user-images.githubusercontent.com/112859814/212275046-821a1693-b8f1-461a-a75a-ed85ac14b19f.jpg alt="Definitieve schets mobiel" width=25%>
+<img src=https://user-images.githubusercontent.com/112859814/212275034-1ea2de5c-5258-4338-a229-3fc6cfebd3f7.jpg alt="Definitieve schets desktop" width=50%>
+
+
