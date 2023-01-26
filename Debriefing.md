@@ -1,6 +1,9 @@
-![image](https://user-images.githubusercontent.com/112859814/211558192-b629e8cb-f4c7-4d0d-b5fb-805300fa1c70.png)
+Wegens privacy redenen zijn de contactgegevens weggelaten.
 
-![image](https://user-images.githubusercontent.com/112859814/211558323-df0ab35f-2f53-496a-b0b3-a6d3f39e7bb4.png)
+![Debriefing screenshot 1](https://user-images.githubusercontent.com/112859814/214951006-c1c3997f-ee4f-463e-8951-ea43b461bc9d.jpg)
+
+![Debriefing screenshot 2](https://user-images.githubusercontent.com/112859814/214951011-f168f14a-9a1f-4e78-a006-2f9c8ad5a2ad.jpg)
+
 
 
 
