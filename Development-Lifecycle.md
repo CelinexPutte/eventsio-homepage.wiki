@@ -38,3 +38,26 @@ Na feedback van de opdrachtgever, is dit de definitieve schets geworden:
 
 # Bouwen
 
+
+
+# Integreren
+
+
+
+# Testen
+Ik heb een aantal testen gedaan. Deze waren voornamelijk gericht op toegankelijkheid.
+
+## Lighthouse
+<img src=https://user-images.githubusercontent.com/112859814/215039081-1d32d22b-1dcf-4b66-a727-0be65d542a8d.jpg alt="Lighthouse test" width=25%>
+
+Van tevoren had ik al naar het contrast gekeken. Oranje en wit heeft een slecht contrast. Deze haalt zelfs niet de AA richtlijnen. Echter heb ik er bij de `<h1>` toch voor gekozen om deze oranje te maken. Ik heb het contrast geprobeerd beter te maken door er een `text-shadow` aan te geven. Helaas kwam deze ook zo nog steeds niet door de test.
+
+## Handmatige tests
+**Keyboard**
+
+Er is een logische tab volgorde door de pagina. De linkjes werken als er op enter gedrukt wordt.
+
+**Screenreader**
+
+De screenreader leest alles goed voor. Op sommige plekken heb ik aria-labels toegevoegd om het duidelijker te maken. 
+
