@@ -4,9 +4,11 @@ Op maandag 9 januari heb ik een briefing gehad bij mijn opdrachtgever. Van tevor
 
 Er bestaat nog geen website. Er is alleen een logo en de kleuren zijn bekend.
 
+
 # Ontwerpen
 
 ## Low-fi schetsen
+
 Ik ben begonnen met ideeën te verkennen door middel van low-fi schetsen:
 
 <img src=https://user-images.githubusercontent.com/112859814/212272952-67ca5cb7-5324-4c94-b089-b2bf47b2bcc1.jpg alt="Low-fi schets 1" width=25%>
@@ -36,23 +38,28 @@ Na feedback van de opdrachtgever, is dit de definitieve schets geworden:
 <img src=https://user-images.githubusercontent.com/112859814/212275046-821a1693-b8f1-461a-a75a-ed85ac14b19f.jpg alt="Definitieve schets mobiel" width=25%>
 <img src=https://user-images.githubusercontent.com/112859814/212275034-1ea2de5c-5258-4338-a229-3fc6cfebd3f7.jpg alt="Definitieve schets desktop" width=50%>
 
+
 # Bouwen
 
 
 
 # Integreren
 
+Alle code staat op GitHub. Deze is ook gerefactord. Zo kan een volgende developer makkelijk verder met mijn code. Ook staat de pagina live.
 
 
 # Testen
+
 Ik heb een aantal testen gedaan. Deze waren voornamelijk gericht op toegankelijkheid.
 
 ## Lighthouse
+
 <img src=https://user-images.githubusercontent.com/112859814/215039081-1d32d22b-1dcf-4b66-a727-0be65d542a8d.jpg alt="Lighthouse test" width=25%>
 
 Van tevoren had ik al naar het contrast gekeken. Oranje en wit heeft een slecht contrast. Deze haalt zelfs niet de AA richtlijnen. Echter heb ik er bij de `<h1>` toch voor gekozen om deze oranje te maken. Ik heb het contrast geprobeerd beter te maken door er een `text-shadow` aan te geven. Helaas kwam deze ook zo nog steeds niet door de test.
 
 ## Handmatige tests
+
 **Keyboard**
 
 Er is een logische tab volgorde door de pagina. De linkjes werken als er op enter gedrukt wordt.
