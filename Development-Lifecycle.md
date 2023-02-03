@@ -41,7 +41,17 @@ Na feedback van de opdrachtgever, is dit de definitieve schets geworden:
 
 # Bouwen
 
+Doordat dit een compleet nieuwe opdracht was, ben ik ook met mijn code weer helemaal opnieuw begonnen. Deze keer heb ik mobile first gewerkt. Ik heb hiervoor het formaat van de iPhone SE gebruikt. 
 
+Ik heb zoveel mogelijk met `flexbox` gewerkt om de website responsive te maken. 
+
+Verder heb ik alle kleuren en vaste afstanden in variabelen in de `:root` gezet.
+
+Ik heb een hamburger menu gemaakt met JavaScript. Hiervoor heb ik een beetje afgekeken bij de code van mijn eerdere hamburger menu voor een ander project. Het verschil is dat ik nu wel snap wat ik schrijf in de code.
+
+Voor dit project heb ik een carrousel gemaakt met afbeeldingen. Hiervoor heb ik met `scrollsnap` gewerkt. Ik had wat moeite met de indicator puntjes, dus die heb ik uiteindelijk weg gelaten. Het idee was om op een groot scherm de carrousel 3 afbeeldingen breed te maken, maar ook dit was voor nu niet gelukt.
+
+Verder heb ik 2 media queries geschreven. Eentje voor medium screen en eentje voor large screen. Bij medium screen worden alle elementen in het midden geplaatst. Bij large screen komen afbeeldingen en tekst naast elkaar in plaats van onder elkaar.
 
 # Integreren
 
